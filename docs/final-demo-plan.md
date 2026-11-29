@@ -1,7 +1,6 @@
 # Final demonstration and submission plan
 
-This is a recording plan, not a claim that the physical demonstration or video
-already exists. Maximum runtime: five minutes. No public video URL is available.
+A [2:04 silent software overview](https://youtu.be/Uue3DDIS1W8) is available, using recorded WSL/QEMU screenshots and source. See the student video wiki for its actual outline. The plan below is for the later physical demonstration, which remains pending. Maximum planned runtime: five minutes.
 
 | Time | Show | Evidence to capture |
 |---|---|---|
@@ -18,8 +17,9 @@ already exists. Maximum runtime: five minutes. No public video URL is available.
   after the actual board/receiver results pass.
 - [ ] Course wiki overview and schedule match current issue state.
 - [ ] Public repository, wiki, source tags and evidence links verified.
-- [ ] Record the demonstration and obtain the actual public video URL.
-- [ ] Add the actual video URL to README/wiki and issue #12.
+- [x] Record the software evidence overview and obtain its actual video URL.
+- [ ] Record the later physical demonstration after hardware acceptance.
+- [x] Add the software video URL to README/wiki and issue #12.
 - [ ] Confirm any required course-specific submission fields in the course UI.
 - [ ] Create the final Sprint 3 tag only after hardware/demo/documentation pass.
 

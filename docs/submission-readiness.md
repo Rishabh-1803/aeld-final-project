@@ -37,7 +37,10 @@ lessons that match the evidence and personal experience. Finish with source
 and evidence links and the deferred power feature. This is an outline, not a
 claim that a physical demonstration has already been recorded.
 
-The hardware session date, physical results, public video URL and submission
-receipt remain pending. A final tag/release is deliberately not created yet.
+The hardware session date, physical results, physical demo and submission receipt remain pending. The silent software overview is available at https://youtu.be/Uue3DDIS1W8; its outline and limitations are in the student video wiki. A final tag/release is deliberately not created yet.
 
 The owner confirmed on November 18 that displayed Coursera dates change. Treat them as informational and recheck at submission; do not change the repository sprint calendar to match them.
+
+## Software-video submission checkpoint — 29 November 2026
+
+The owner requested a software-only evidence video before the borrowed-board session. The actual upload is linked in README and the video wiki. The Coursera demo form expects the **wiki page URL**, not just the raw video link. The repository URL is used for Sprint 3. This checkpoint does not waive physical project gates or imply that Coursera has accepted or graded the work.

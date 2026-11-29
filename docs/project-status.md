@@ -55,3 +55,5 @@ Online Coursera enrollment is confirmed. Status and Sprint assignments are synch
 Owner review passed: [review report](../evidence/input/2026-11-17-owner-review.md). See [submission readiness](submission-readiness.md) for the remaining gates and [physical results sheet](final-session-results.md) for the borrowed-board session.
 
 November 18 pre-hardware audit: architecture and video navigation updated; queued-event EFAULT coverage confirmed in five passing diagnostic self-test runs. Physical gates and final recording remain pending. Displayed course dates are informational and will be rechecked at submission.
+
+November 29: [silent software overview video](https://youtu.be/Uue3DDIS1W8) published by the owner, linked with an accurate outline in the student video wiki. Uses recorded software evidence; physical acceptance, final hardware demonstration, final release and course submission remain pending.

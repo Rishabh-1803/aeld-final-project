@@ -236,4 +236,4 @@ Owner laptop review: [November 17 results](https://github.com/Rishabh-1803/aeld-
 
 ## Student Video Demos
 
-- [Rishabh Shah Final Project Video](https://github.com/Rishabh-1803/aeld-final-project/wiki/Rishabh-Shah-Final-Project-Video) — outline prepared; recording and public video link pending hardware acceptance.
+- [Rishabh Shah Final Project Video](https://github.com/Rishabh-1803/aeld-final-project/wiki/Rishabh-Shah-Final-Project-Video) — [software video available](https://youtu.be/Uue3DDIS1W8) (2:04, silent recorded-evidence overview); physical hardware demonstration pending.

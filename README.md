@@ -143,3 +143,7 @@ Physical session: [checklist](docs/physical-test-session.md). Final demonstratio
 [Pi image build and offline verification](evidence/builds/2026-11-17-rpi4-build.md) · [Local Wi-Fi/SSH setup](docs/local-test-access.md). The provisioned SD image is kept local because it contains the private network profile.
 
 Owner laptop review: [November 17 results](https://github.com/Rishabh-1803/aeld-final-project/blob/main/evidence/input/2026-11-17-owner-review.md). The saved live schedule is grouped by Sprint.
+
+## Software demonstration video
+
+[Watch the 2:04 silent software overview](https://youtu.be/Uue3DDIS1W8) · [Video outline, challenges and lessons](https://github.com/Rishabh-1803/aeld-final-project/wiki/Rishabh-Shah-Final-Project-Video). The video uses actual recorded WSL/QEMU output and repository screenshots. Physical Pi/receiver validation and a later hardware demonstration remain pending.
